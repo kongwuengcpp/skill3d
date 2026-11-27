@@ -5,7 +5,7 @@
   "scripts": {
     "build": "tsc --noEmit",
     "studio": "remotion studio src/index.ts",
-    "render": "remotion render src/index.ts MolassesShort out/video.mp4 --codec h264 --crf 16 --scale 1.3333"
+    "render": "remotion render src/index.ts MolassesShort out/video.mp4 --codec h264 --crf 16"
   },
   "dependencies": {
     "@react-three/fiber": "9.1.2",

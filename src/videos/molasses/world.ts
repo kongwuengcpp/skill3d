@@ -68,7 +68,7 @@ export class World {
     // Lights
     this.sun = new THREE.DirectionalLight("#fff3e0", 2.8);
     this.sun.castShadow = true;
-    this.sun.shadow.mapSize.set(2048, 2048);
+    this.sun.shadow.mapSize.set(1024, 1024);
     this.sun.shadow.camera.near = 1;
     this.sun.shadow.camera.far = 160;
     const d = 45;

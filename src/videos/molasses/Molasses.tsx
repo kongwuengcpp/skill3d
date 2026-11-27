@@ -53,7 +53,7 @@ const Inner: React.FC<{ id: number }> = ({ id }) => {
 
   const post = useMemo(
     () => (
-      <EffectComposer multisampling={4}>
+      <EffectComposer multisampling={0}>
         <primitive object={fx.ink} dispose={null} />
         <primitive object={fx.lens.pre} dispose={null} />
         <primitive object={fx.lens.main} dispose={null} />
