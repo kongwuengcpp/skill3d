@@ -1,0 +1,56 @@
+name: Render Cartoon 3D Short (2K)
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main, master]
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Install system dependencies for Chromium & FFmpeg
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg libnss3 libatk1.0-0 libatk-bridge2.0-0 libcups2 libdrm2 libxkbcommon0 libxcomposite1 libxdamage1 libxfixes3 libxrandr2 libgbm1 libasound2t64
+
+      - name: Install npm dependencies
+        run: npm install
+
+      - name: Typecheck
+        run: npx tsc --noEmit
+
+      - name: Render 2K vertical video with Remotion
+        run: |
+          mkdir -p out
+          npx remotion render src/index.ts MolassesShort out/raw.mp4 \
+            --codec h264 \
+            --crf 16 \
+            --scale 1.3333 \
+            --gl=angle \
+            --angle-backend=swiftshader \
+            --concurrency=2
+
+      - name: Mux 48kHz audio mix
+        run: |
+          ffmpeg -y -i out/raw.mp4 -i public/mix.wav \
+            -map 0:v:0 -map 1:a:0 \
+            -c:v copy -c:a aac -b:a 192k -shortest \
+            out/molasses-short-2k.mp4
+
+      - name: Upload rendered MP4 artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: molasses-short-2k
+          path: out/molasses-short-2k.mp4
+          retention-days: 14

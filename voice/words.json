@@ -1,0 +1,1032 @@
+[
+  {
+    "word": "A",
+    "start": 0.1,
+    "end": 0.234
+  },
+  {
+    "word": "giant",
+    "start": 0.245,
+    "end": 0.524
+  },
+  {
+    "word": "tank",
+    "start": 0.535,
+    "end": 0.77
+  },
+  {
+    "word": "of",
+    "start": 0.781,
+    "end": 0.87
+  },
+  {
+    "word": "pancake",
+    "start": 0.881,
+    "end": 1.35
+  },
+  {
+    "word": "syrup",
+    "start": 1.361,
+    "end": 1.662
+  },
+  {
+    "word": "flooded",
+    "start": 1.674,
+    "end": 1.953
+  },
+  {
+    "word": "Boston",
+    "start": 1.964,
+    "end": 2.433
+  },
+  {
+    "word": "and",
+    "start": 2.455,
+    "end": 2.567
+  },
+  {
+    "word": "outran",
+    "start": 2.578,
+    "end": 2.924
+  },
+  {
+    "word": "every",
+    "start": 2.946,
+    "end": 3.125
+  },
+  {
+    "word": "car",
+    "start": 3.136,
+    "end": 3.404
+  },
+  {
+    "word": "in",
+    "start": 3.415,
+    "end": 3.504
+  },
+  {
+    "word": "town",
+    "start": 3.515,
+    "end": 3.85
+  },
+  {
+    "word": "It's",
+    "start": 4.168,
+    "end": 4.38
+  },
+  {
+    "word": "January 1919",
+    "start": 4.391,
+    "end": 5.954
+  },
+  {
+    "word": "and",
+    "start": 6.255,
+    "end": 6.333
+  },
+  {
+    "word": "a",
+    "start": 6.345,
+    "end": 6.389
+  },
+  {
+    "word": "five-story",
+    "start": 6.4,
+    "end": 6.958
+  },
+  {
+    "word": "steel",
+    "start": 6.97,
+    "end": 7.249
+  },
+  {
+    "word": "drum",
+    "start": 7.26,
+    "end": 7.45
+  },
+  {
+    "word": "on",
+    "start": 7.461,
+    "end": 7.516
+  },
+  {
+    "word": "the",
+    "start": 7.528,
+    "end": 7.583
+  },
+  {
+    "word": "harbor",
+    "start": 7.595,
+    "end": 7.941
+  },
+  {
+    "word": "holds",
+    "start": 7.952,
+    "end": 8.231
+  },
+  {
+    "word": "twelve",
+    "start": 8.242,
+    "end": 8.566
+  },
+  {
+    "word": "thousand",
+    "start": 8.577,
+    "end": 8.934
+  },
+  {
+    "word": "tons",
+    "start": 8.945,
+    "end": 9.157
+  },
+  {
+    "word": "of",
+    "start": 9.168,
+    "end": 9.224
+  },
+  {
+    "word": "sweet",
+    "start": 9.235,
+    "end": 9.503
+  },
+  {
+    "word": "molasses",
+    "start": 9.514,
+    "end": 10.106
+  },
+  {
+    "word": "The",
+    "start": 10.429,
+    "end": 10.586
+  },
+  {
+    "word": "tank",
+    "start": 10.597,
+    "end": 10.798
+  },
+  {
+    "word": "leaks",
+    "start": 10.809,
+    "end": 10.954
+  },
+  {
+    "word": "from",
+    "start": 10.965,
+    "end": 11.11
+  },
+  {
+    "word": "day",
+    "start": 11.121,
+    "end": 11.3
+  },
+  {
+    "word": "one",
+    "start": 11.311,
+    "end": 11.557
+  },
+  {
+    "word": "groaning",
+    "start": 11.914,
+    "end": 12.226
+  },
+  {
+    "word": "every",
+    "start": 12.238,
+    "end": 12.405
+  },
+  {
+    "word": "time",
+    "start": 12.416,
+    "end": 12.639
+  },
+  {
+    "word": "it's",
+    "start": 12.65,
+    "end": 12.762
+  },
+  {
+    "word": "filled",
+    "start": 12.773,
+    "end": 13.075
+  },
+  {
+    "word": "Instead",
+    "start": 13.398,
+    "end": 13.8
+  },
+  {
+    "word": "of",
+    "start": 13.811,
+    "end": 13.878
+  },
+  {
+    "word": "fixing",
+    "start": 13.889,
+    "end": 14.246
+  },
+  {
+    "word": "it",
+    "start": 14.258,
+    "end": 14.358
+  },
+  {
+    "word": "the",
+    "start": 14.559,
+    "end": 14.637
+  },
+  {
+    "word": "company",
+    "start": 14.648,
+    "end": 14.961
+  },
+  {
+    "word": "paints",
+    "start": 14.972,
+    "end": 15.296
+  },
+  {
+    "word": "the",
+    "start": 15.307,
+    "end": 15.374
+  },
+  {
+    "word": "whole",
+    "start": 15.385,
+    "end": 15.642
+  },
+  {
+    "word": "thing",
+    "start": 15.653,
+    "end": 15.887
+  },
+  {
+    "word": "brown",
+    "start": 15.898,
+    "end": 16.188
+  },
+  {
+    "word": "to",
+    "start": 16.2,
+    "end": 16.266
+  },
+  {
+    "word": "hide",
+    "start": 16.278,
+    "end": 16.501
+  },
+  {
+    "word": "the",
+    "start": 16.512,
+    "end": 16.568
+  },
+  {
+    "word": "drips",
+    "start": 16.579,
+    "end": 16.992
+  },
+  {
+    "word": "while",
+    "start": 17.238,
+    "end": 17.371
+  },
+  {
+    "word": "neighborhood",
+    "start": 17.383,
+    "end": 17.762
+  },
+  {
+    "word": "kids",
+    "start": 17.773,
+    "end": 17.996
+  },
+  {
+    "word": "line",
+    "start": 18.008,
+    "end": 18.264
+  },
+  {
+    "word": "up",
+    "start": 18.275,
+    "end": 18.398
+  },
+  {
+    "word": "with",
+    "start": 18.409,
+    "end": 18.51
+  },
+  {
+    "word": "buckets",
+    "start": 18.521,
+    "end": 18.822
+  },
+  {
+    "word": "for",
+    "start": 18.834,
+    "end": 18.945
+  },
+  {
+    "word": "free",
+    "start": 18.956,
+    "end": 19.157
+  },
+  {
+    "word": "syrup",
+    "start": 19.168,
+    "end": 19.559
+  },
+  {
+    "word": "Then",
+    "start": 19.883,
+    "end": 20.072
+  },
+  {
+    "word": "a",
+    "start": 20.084,
+    "end": 20.128
+  },
+  {
+    "word": "warm",
+    "start": 20.139,
+    "end": 20.429
+  },
+  {
+    "word": "afternoon",
+    "start": 20.452,
+    "end": 20.898
+  },
+  {
+    "word": "hits",
+    "start": 20.909,
+    "end": 21.155
+  },
+  {
+    "word": "after",
+    "start": 21.166,
+    "end": 21.445
+  },
+  {
+    "word": "a",
+    "start": 21.456,
+    "end": 21.501
+  },
+  {
+    "word": "freezing",
+    "start": 21.512,
+    "end": 21.914
+  },
+  {
+    "word": "week",
+    "start": 21.925,
+    "end": 22.182
+  },
+  {
+    "word": "and",
+    "start": 22.55,
+    "end": 22.606
+  },
+  {
+    "word": "the",
+    "start": 22.617,
+    "end": 22.695
+  },
+  {
+    "word": "rivets",
+    "start": 22.706,
+    "end": 23.008
+  },
+  {
+    "word": "start",
+    "start": 23.019,
+    "end": 23.264
+  },
+  {
+    "word": "popping",
+    "start": 23.275,
+    "end": 23.621
+  },
+  {
+    "word": "like",
+    "start": 23.633,
+    "end": 23.789
+  },
+  {
+    "word": "firecrackers",
+    "start": 23.8,
+    "end": 24.581
+  },
+  {
+    "word": "One",
+    "start": 24.905,
+    "end": 25.162
+  },
+  {
+    "word": "loud",
+    "start": 25.173,
+    "end": 25.385
+  },
+  {
+    "word": "bang",
+    "start": 25.396,
+    "end": 25.619
+  },
+  {
+    "word": "later",
+    "start": 25.63,
+    "end": 25.954
+  },
+  {
+    "word": "the",
+    "start": 26.054,
+    "end": 26.144
+  },
+  {
+    "word": "steel",
+    "start": 26.155,
+    "end": 26.479
+  },
+  {
+    "word": "splits",
+    "start": 26.49,
+    "end": 26.836
+  },
+  {
+    "word": "wide",
+    "start": 26.847,
+    "end": 27.126
+  },
+  {
+    "word": "open",
+    "start": 27.137,
+    "end": 27.472
+  },
+  {
+    "word": "and",
+    "start": 27.483,
+    "end": 27.572
+  },
+  {
+    "word": "sends",
+    "start": 27.584,
+    "end": 27.829
+  },
+  {
+    "word": "a",
+    "start": 27.84,
+    "end": 27.885
+  },
+  {
+    "word": "twenty-five-foot",
+    "start": 27.896,
+    "end": 28.677
+  },
+  {
+    "word": "wave",
+    "start": 28.688,
+    "end": 28.979
+  },
+  {
+    "word": "tearing",
+    "start": 29.001,
+    "end": 29.325
+  },
+  {
+    "word": "down",
+    "start": 29.336,
+    "end": 29.537
+  },
+  {
+    "word": "the",
+    "start": 29.548,
+    "end": 29.615
+  },
+  {
+    "word": "street",
+    "start": 29.626,
+    "end": 29.95
+  },
+  {
+    "word": "at",
+    "start": 29.961,
+    "end": 30.05
+  },
+  {
+    "word": "thirty-five",
+    "start": 30.061,
+    "end": 30.597
+  },
+  {
+    "word": "miles",
+    "start": 30.608,
+    "end": 30.887
+  },
+  {
+    "word": "an",
+    "start": 30.898,
+    "end": 30.965
+  },
+  {
+    "word": "hour",
+    "start": 30.976,
+    "end": 31.255
+  },
+  {
+    "word": "Houses",
+    "start": 31.579,
+    "end": 31.925
+  },
+  {
+    "word": "snap",
+    "start": 31.936,
+    "end": 32.148
+  },
+  {
+    "word": "like",
+    "start": 32.159,
+    "end": 32.304
+  },
+  {
+    "word": "toothpicks",
+    "start": 32.316,
+    "end": 32.851
+  },
+  {
+    "word": "and",
+    "start": 33.063,
+    "end": 33.197
+  },
+  {
+    "word": "a",
+    "start": 33.209,
+    "end": 33.253
+  },
+  {
+    "word": "train",
+    "start": 33.264,
+    "end": 33.61
+  },
+  {
+    "word": "bridge",
+    "start": 33.621,
+    "end": 33.833
+  },
+  {
+    "word": "crumples",
+    "start": 33.845,
+    "end": 34.179
+  },
+  {
+    "word": "in",
+    "start": 34.191,
+    "end": 34.269
+  },
+  {
+    "word": "seconds",
+    "start": 34.28,
+    "end": 34.771
+  },
+  {
+    "word": "Luckily",
+    "start": 35.095,
+    "end": 35.608
+  },
+  {
+    "word": "the",
+    "start": 35.697,
+    "end": 35.787
+  },
+  {
+    "word": "syrup",
+    "start": 35.798,
+    "end": 36.188
+  },
+  {
+    "word": "wasn't",
+    "start": 36.2,
+    "end": 36.423
+  },
+  {
+    "word": "boiling",
+    "start": 36.434,
+    "end": 36.758
+  },
+  {
+    "word": "hot",
+    "start": 36.769,
+    "end": 37.07
+  },
+  {
+    "word": "Unluckily",
+    "start": 37.394,
+    "end": 38.019
+  },
+  {
+    "word": "the",
+    "start": 38.075,
+    "end": 38.164
+  },
+  {
+    "word": "cold",
+    "start": 38.175,
+    "end": 38.443
+  },
+  {
+    "word": "air",
+    "start": 38.454,
+    "end": 38.588
+  },
+  {
+    "word": "turned",
+    "start": 38.599,
+    "end": 38.889
+  },
+  {
+    "word": "it",
+    "start": 38.9,
+    "end": 38.979
+  },
+  {
+    "word": "into",
+    "start": 38.99,
+    "end": 39.146
+  },
+  {
+    "word": "thick",
+    "start": 39.157,
+    "end": 39.425
+  },
+  {
+    "word": "glue",
+    "start": 39.436,
+    "end": 39.693
+  },
+  {
+    "word": "that",
+    "start": 39.704,
+    "end": 39.804
+  },
+  {
+    "word": "trapped",
+    "start": 39.816,
+    "end": 40.184
+  },
+  {
+    "word": "everyone",
+    "start": 40.251,
+    "end": 40.552
+  },
+  {
+    "word": "inside",
+    "start": 40.563,
+    "end": 41.043
+  },
+  {
+    "word": "You",
+    "start": 41.367,
+    "end": 41.557
+  },
+  {
+    "word": "see",
+    "start": 41.568,
+    "end": 41.869
+  },
+  {
+    "word": "warm",
+    "start": 42.048,
+    "end": 42.237
+  },
+  {
+    "word": "molasses",
+    "start": 42.249,
+    "end": 42.706
+  },
+  {
+    "word": "ferments",
+    "start": 42.717,
+    "end": 43.164
+  },
+  {
+    "word": "and",
+    "start": 43.175,
+    "end": 43.287
+  },
+  {
+    "word": "builds",
+    "start": 43.298,
+    "end": 43.633
+  },
+  {
+    "word": "gas",
+    "start": 43.644,
+    "end": 43.934
+  },
+  {
+    "word": "like",
+    "start": 43.945,
+    "end": 44.079
+  },
+  {
+    "word": "a",
+    "start": 44.09,
+    "end": 44.124
+  },
+  {
+    "word": "shaken",
+    "start": 44.135,
+    "end": 44.47
+  },
+  {
+    "word": "soda",
+    "start": 44.481,
+    "end": 44.782
+  },
+  {
+    "word": "bottle",
+    "start": 44.793,
+    "end": 45.083
+  },
+  {
+    "word": "left",
+    "start": 45.095,
+    "end": 45.318
+  },
+  {
+    "word": "in",
+    "start": 45.329,
+    "end": 45.385
+  },
+  {
+    "word": "the",
+    "start": 45.396,
+    "end": 45.452
+  },
+  {
+    "word": "sun",
+    "start": 45.463,
+    "end": 45.798
+  },
+  {
+    "word": "Add",
+    "start": 46.121,
+    "end": 46.333
+  },
+  {
+    "word": "twelve",
+    "start": 46.345,
+    "end": 46.579
+  },
+  {
+    "word": "thousand",
+    "start": 46.59,
+    "end": 46.936
+  },
+  {
+    "word": "tons",
+    "start": 46.947,
+    "end": 47.159
+  },
+  {
+    "word": "of",
+    "start": 47.171,
+    "end": 47.249
+  },
+  {
+    "word": "liquid",
+    "start": 47.26,
+    "end": 47.505
+  },
+  {
+    "word": "weight",
+    "start": 47.517,
+    "end": 47.74
+  },
+  {
+    "word": "pushing",
+    "start": 47.751,
+    "end": 48.041
+  },
+  {
+    "word": "from",
+    "start": 48.052,
+    "end": 48.164
+  },
+  {
+    "word": "above",
+    "start": 48.175,
+    "end": 48.521
+  },
+  {
+    "word": "and",
+    "start": 48.845,
+    "end": 48.9
+  },
+  {
+    "word": "thin",
+    "start": 48.912,
+    "end": 49.157
+  },
+  {
+    "word": "brittle",
+    "start": 49.168,
+    "end": 49.414
+  },
+  {
+    "word": "steel",
+    "start": 49.425,
+    "end": 49.737
+  },
+  {
+    "word": "never",
+    "start": 49.749,
+    "end": 49.961
+  },
+  {
+    "word": "stood",
+    "start": 49.972,
+    "end": 50.15
+  },
+  {
+    "word": "a",
+    "start": 50.162,
+    "end": 50.195
+  },
+  {
+    "word": "chance",
+    "start": 50.206,
+    "end": 50.675
+  },
+  {
+    "word": "Twenty-one",
+    "start": 50.999,
+    "end": 51.456
+  },
+  {
+    "word": "people",
+    "start": 51.467,
+    "end": 51.746
+  },
+  {
+    "word": "died",
+    "start": 51.758,
+    "end": 52.137
+  },
+  {
+    "word": "and",
+    "start": 52.371,
+    "end": 52.461
+  },
+  {
+    "word": "the",
+    "start": 52.472,
+    "end": 52.539
+  },
+  {
+    "word": "city",
+    "start": 52.55,
+    "end": 52.818
+  },
+  {
+    "word": "finally",
+    "start": 52.829,
+    "end": 53.22
+  },
+  {
+    "word": "forced",
+    "start": 53.231,
+    "end": 53.599
+  },
+  {
+    "word": "engineers",
+    "start": 53.61,
+    "end": 53.99
+  },
+  {
+    "word": "to",
+    "start": 54.001,
+    "end": 54.079
+  },
+  {
+    "word": "sign",
+    "start": 54.09,
+    "end": 54.57
+  },
+  {
+    "word": "and",
+    "start": 54.592,
+    "end": 54.693
+  },
+  {
+    "word": "stamp",
+    "start": 54.704,
+    "end": 55.072
+  },
+  {
+    "word": "every",
+    "start": 55.173,
+    "end": 55.407
+  },
+  {
+    "word": "building",
+    "start": 55.418,
+    "end": 55.742
+  },
+  {
+    "word": "plan",
+    "start": 55.753,
+    "end": 56.054
+  },
+  {
+    "word": "before",
+    "start": 56.077,
+    "end": 56.367
+  },
+  {
+    "word": "construction",
+    "start": 56.378,
+    "end": 56.936
+  },
+  {
+    "word": "And",
+    "start": 57.26,
+    "end": 57.45
+  },
+  {
+    "word": "locals",
+    "start": 57.461,
+    "end": 57.784
+  },
+  {
+    "word": "swore",
+    "start": 57.796,
+    "end": 58.075
+  },
+  {
+    "word": "that",
+    "start": 58.086,
+    "end": 58.197
+  },
+  {
+    "word": "for",
+    "start": 58.209,
+    "end": 58.331
+  },
+  {
+    "word": "decades",
+    "start": 58.342,
+    "end": 58.867
+  },
+  {
+    "word": "Boston",
+    "start": 58.979,
+    "end": 59.38
+  },
+  {
+    "word": "streets",
+    "start": 59.392,
+    "end": 59.737
+  },
+  {
+    "word": "still",
+    "start": 59.749,
+    "end": 59.983
+  },
+  {
+    "word": "smelled",
+    "start": 59.994,
+    "end": 60.273
+  },
+  {
+    "word": "like",
+    "start": 60.284,
+    "end": 60.407
+  },
+  {
+    "word": "breakfast",
+    "start": 60.418,
+    "end": 60.842
+  },
+  {
+    "word": "on",
+    "start": 60.854,
+    "end": 60.921
+  },
+  {
+    "word": "a",
+    "start": 60.932,
+    "end": 60.954
+  },
+  {
+    "word": "hot",
+    "start": 60.965,
+    "end": 61.177
+  },
+  {
+    "word": "summer",
+    "start": 61.188,
+    "end": 61.467
+  },
+  {
+    "word": "day",
+    "start": 61.479,
+    "end": 61.679
+  }
+]
