@@ -1,4 +1,4 @@
-name: Render Cartoon 3D Short (1080p Sharded x8)
+name: Render Cartoon 3D Short (720p Fast Sharded x20)
 
 on:
   workflow_dispatch:
@@ -20,27 +20,51 @@ jobs:
   render_chunks:
     needs: typecheck
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 90
     strategy:
       fail-fast: true
       matrix:
         include:
           - idx: 0
-            range: "0-234"
+            range: "0-93"
           - idx: 1
-            range: "235-469"
+            range: "94-187"
           - idx: 2
-            range: "470-704"
+            range: "188-281"
           - idx: 3
-            range: "705-938"
+            range: "282-375"
           - idx: 4
-            range: "939-1172"
+            range: "376-469"
           - idx: 5
-            range: "1173-1406"
+            range: "470-563"
           - idx: 6
-            range: "1407-1640"
+            range: "564-657"
           - idx: 7
-            range: "1641-1874"
+            range: "658-751"
+          - idx: 8
+            range: "752-845"
+          - idx: 9
+            range: "846-939"
+          - idx: 10
+            range: "940-1033"
+          - idx: 11
+            range: "1034-1127"
+          - idx: 12
+            range: "1128-1221"
+          - idx: 13
+            range: "1222-1315"
+          - idx: 14
+            range: "1316-1409"
+          - idx: 15
+            range: "1410-1502"
+          - idx: 16
+            range: "1503-1595"
+          - idx: 17
+            range: "1596-1688"
+          - idx: 18
+            range: "1689-1781"
+          - idx: 19
+            range: "1782-1874"
 
     steps:
       - name: Checkout repository
@@ -65,8 +89,9 @@ jobs:
           mkdir -p out
           npx remotion render src/index.ts MolassesShort "out/chunk-${{ matrix.idx }}.mp4" \
             --frames="${{ matrix.range }}" \
+            --scale=0.6667 \
             --codec=h264 \
-            --crf=16 \
+            --crf=18 \
             --gl=angle \
             --angle-backend=swiftshader \
             --timeout=180000 \
@@ -100,17 +125,17 @@ jobs:
         run: |
           mkdir -p out
           rm -f chunks/list.txt
-          for i in 0 1 2 3 4 5 6 7; do
+          for i in $(seq 0 19); do
             echo "file 'chunk-${i}.mp4'" >> chunks/list.txt
           done
           ffmpeg -y -f concat -safe 0 -i chunks/list.txt -i public/mix.wav \
             -map 0:v:0 -map 1:a:0 \
             -c:v copy -c:a aac -b:a 192k -shortest \
-            out/molasses-short-1080p.mp4
+            out/molasses-short-720p.mp4
 
       - name: Upload final MP4 artifact
         uses: actions/upload-artifact@v4
         with:
-          name: molasses-short-1080p
-          path: out/molasses-short-1080p.mp4
+          name: molasses-short-720p
+          path: out/molasses-short-720p.mp4
           retention-days: 14

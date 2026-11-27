@@ -55,8 +55,6 @@ const Inner: React.FC<{ id: number }> = ({ id }) => {
     () => (
       <EffectComposer multisampling={0}>
         <primitive object={fx.ink} dispose={null} />
-        <primitive object={fx.lens.pre} dispose={null} />
-        <primitive object={fx.lens.main} dispose={null} />
         <primitive object={fx.bloom} dispose={null} />
         <primitive object={fx.tone} dispose={null} />
         <primitive object={fx.grade} dispose={null} />
