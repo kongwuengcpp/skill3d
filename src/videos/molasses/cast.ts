@@ -147,8 +147,8 @@ export class CastManager {
     }
     for (const fx of this.fxCards) fx.mesh.visible = false;
 
-    const worker: Outfit = { ...townsfolk(2), jacket: "#4f6d8a", hat: "cap" };
-    const engineer: Outfit = { ...PARENT, jacket: "#364458", hat: "cap" };
+    const worker: Outfit = { ...townsfolk(2), jacket: "#4f6d8a", hat: "cap", cap: "#c8863c" };
+    const engineer: Outfit = { ...PARENT, jacket: "#364458", hat: "cap", cap: "#2c3440" };
 
     if (mode === "hook" || mode === "burst") {
       // People running down Commercial St ahead of the wave
