@@ -1,4 +1,4 @@
-name: Render Cartoon 3D Short (2K)
+name: Render Cartoon 3D Short (1080p Sharded x8)
 
 on:
   workflow_dispatch:
@@ -6,9 +6,41 @@ on:
     branches: [main, master]
 
 jobs:
-  render:
+  typecheck:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+      - run: npm ci
+      - run: npx tsc --noEmit
+
+  render_chunks:
+    needs: typecheck
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: true
+      matrix:
+        include:
+          - idx: 0
+            range: "0-234"
+          - idx: 1
+            range: "235-469"
+          - idx: 2
+            range: "470-704"
+          - idx: 3
+            range: "705-938"
+          - idx: 4
+            range: "939-1172"
+          - idx: 5
+            range: "1173-1406"
+          - idx: 6
+            range: "1407-1640"
+          - idx: 7
+            range: "1641-1874"
 
     steps:
       - name: Checkout repository
@@ -18,37 +50,65 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: "22"
+          cache: "npm"
 
-      - name: Install system dependencies for Chromium & FFmpeg
+      - name: Install Chromium system dependencies
         run: |
           sudo apt-get update
-          sudo apt-get install -y ffmpeg libnss3 libatk1.0-0 libatk-bridge2.0-0 libcups2 libdrm2 libxkbcommon0 libxcomposite1 libxdamage1 libxfixes3 libxrandr2 libgbm1 libasound2t64
+          sudo apt-get install -y libnss3 libatk1.0-0 libatk-bridge2.0-0 libcups2 libdrm2 libxkbcommon0 libxcomposite1 libxdamage1 libxfixes3 libxrandr2 libgbm1 libasound2t64
 
       - name: Install npm dependencies
-        run: npm install
+        run: npm ci
 
-      - name: Typecheck
-        run: npx tsc --noEmit
-
-      - name: Render 1080x1920 vertical video with Remotion
+      - name: Render chunk ${{ matrix.idx }} (${{ matrix.range }})
         run: |
           mkdir -p out
-          npx remotion render src/index.ts MolassesShort out/raw.mp4 \
-            --codec h264 \
-            --crf 16 \
+          npx remotion render src/index.ts MolassesShort "out/chunk-${{ matrix.idx }}.mp4" \
+            --frames="${{ matrix.range }}" \
+            --codec=h264 \
+            --crf=16 \
             --gl=angle \
             --angle-backend=swiftshader \
             --timeout=180000 \
             --concurrency=2
 
-      - name: Mux 48kHz audio mix
+      - name: Upload chunk ${{ matrix.idx }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: chunk-${{ matrix.idx }}
+          path: out/chunk-${{ matrix.idx }}.mp4
+          retention-days: 1
+
+  merge:
+    needs: render_chunks
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install FFmpeg
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+
+      - name: Download all rendered chunks
+        uses: actions/download-artifact@v4
+        with:
+          pattern: chunk-*
+          path: chunks
+          merge-multiple: true
+
+      - name: Concatenate chunks and mux 48kHz audio
         run: |
-          ffmpeg -y -i out/raw.mp4 -i public/mix.wav \
+          mkdir -p out
+          rm -f chunks/list.txt
+          for i in 0 1 2 3 4 5 6 7; do
+            echo "file 'chunk-${i}.mp4'" >> chunks/list.txt
+          done
+          ffmpeg -y -f concat -safe 0 -i chunks/list.txt -i public/mix.wav \
             -map 0:v:0 -map 1:a:0 \
             -c:v copy -c:a aac -b:a 192k -shortest \
             out/molasses-short-1080p.mp4
 
-      - name: Upload rendered MP4 artifact
+      - name: Upload final MP4 artifact
         uses: actions/upload-artifact@v4
         with:
           name: molasses-short-1080p
